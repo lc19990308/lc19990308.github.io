@@ -40,9 +40,9 @@
     <main id="main" tabindex="-1">
       <section class="hero-section" aria-labelledby="hero-title">
         <div class="hero-copy od-stack">
-          <p class="eyebrow">LEWCHAW / FRONTEND ENGINEER</p>
+          <p class="eyebrow">LEWCHAW / FRONTEND ENGINEER · AI ENGINEERING</p>
           <h1 id="hero-title">把复杂业务<br><em>做成真实产品。</em></h1>
-          <p class="hero-summary">你好，我是 LewChaw。专注业务前端与组件工程、跨端集成与自动化，持续实践 AI 应用。</p>
+          <p class="hero-summary">你好，我是 LewChaw（刘超）。前端开发工程师，深耕 Vue 生态、uni-app 跨端与 AI 工程化，专注金融投研、企业 CRM 与工业级测试协同平台的架构与自动化交付。</p>
           <div class="hero-actions od-cluster" aria-label="主要入口">
             <a class="btn btn-primary" href="#projects">探索精选项目
               <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg>
@@ -54,7 +54,7 @@
           <dl class="hero-facts od-cluster" aria-label="个人概览">
             <div class="od-stat"><dt>工程经验</dt><dd class="od-nowrap">7 <span>年</span></dd></div>
             <div class="od-stat"><dt>交付项目</dt><dd class="od-nowrap">15+</dd></div>
-            <div class="od-stat"><dt>专注领域</dt><dd class="od-nowrap">Web <span>/ IoT / AI</span></dd></div>
+            <div class="od-stat"><dt>专注领域</dt><dd class="od-nowrap">跨端 <span>/ 质量保障 / AI</span></dd></div>
           </dl>
         </div>
         <div class="station-viewer panel" data-state="poster" role="region" aria-label="三维前端驿站">
@@ -112,15 +112,15 @@
             <span class="project-index">01</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-ys-research">YS 投研金融数据平台</h3>
+                <h3 id="card-ys-research">YS 金融智能投研平台</h3>
                 <span class="project-state">FRONTEND</span>
               </div>
-              <p>参与约 150 页的投研平台前端开发，封装 ECharts 图表、菜单栏、Banner、Swiper 与侧边栏等公共组件，优化大数据量 K 线、首屏加载与模块耦合，并参与专家库会议系统建设。</p>
+              <p>面向专业投资者的金融智能投研终端。前端一期独立开发，搭建 GitLab CI 质量门禁；基于 fetch + ReadableStream 实现 SSE 流式问答与会话恢复，用 Vitest / Playwright 保障核心链路；通过窗口抽稀与切片加载改善海量 K 线渲染。</p>
               <div class="tag-list" aria-label="技术栈">
-                <span>Vue 3</span><span>TypeScript</span><span>ECharts 6</span><span>组件工程</span>
+                <span>Vue 3</span><span>ECharts</span><span>SSE</span><span>Vitest / Playwright</span>
               </div>
             </div>
-            <span class="project-metric">组件与性能</span>
+            <span class="project-metric">独立架构 · AI 问答</span>
           </a>
 
           <a class="project-card" aria-labelledby="card-short-video" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
@@ -140,13 +140,13 @@
             <span class="project-index">03</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-mbse">MBSE 数据接口测试平台</h3>
+                <h3 id="card-mbse">MBSE 工业数据接口自动化测试平台</h3>
                 <span class="project-state">INDUSTRIAL</span>
               </div>
-              <p>面向航空航天与汽车仿真测试，打通接口定义、AI 用例生成、异步执行、实时监控与报告导出。</p>
-              <div class="tag-list"><span>TypeScript</span><span>WebSocket</span><span>CATIA</span><span>OpenModelica</span></div>
+              <p>面向工业仿真软件的数据接口自动化校验平台，打通接口定义、Schema 校验、用例生成与脚本执行。参与整体前端开发，落地基于 JSON Schema 强约束的提示词工程与「模型生成 → 人工审核 → 入库」闭环。</p>
+              <div class="tag-list"><span>Vue 3</span><span>JSON Schema</span><span>Prompt Engineering</span><span>Vitest</span></div>
             </div>
-            <span class="project-metric">12 Modules</span>
+            <span class="project-metric">HITL 审核闭环</span>
           </a>
 
           <a class="project-card" aria-labelledby="card-ship-software" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
@@ -166,13 +166,13 @@
             <span class="project-index">05</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-xingyuan-crm">星源 CRM 移动端</h3>
+                <h3 id="card-xingyuan-crm">星源企业级电销 CRM（Web + App）</h3>
                 <span class="project-state">PUBLISHED</span>
               </div>
-              <p>负责 CRM App 前端，使用 AutoX.js、节点树与 OCR 自动录入和拨号；通过原生插件与无障碍服务监听通话及录音，适配 Xiaomi、OPPO、vivo、Huawei 设备。拨号前生成唯一 key，支持返回 App 后上传与遗漏录音补偿。</p>
-              <div class="tag-list"><span>uni-app</span><span>AutoX.js</span><span>OCR</span><span>原生插件</span></div>
+              <p>双端统一线索生命周期：公海池流转、动态分配与跟进转客。Web 端封装 JsSIP 软电话并打通话单与录音回放；App 端 MQTT 信令 + Android 原生双卡选卡外呼，弱网下静默重试保障话单与录音不丢失。</p>
+              <div class="tag-list"><span>Vue 3</span><span>uni-app</span><span>JsSIP</span><span>MQTT</span></div>
             </div>
-            <span class="project-metric">自动化 · 录音补偿</span>
+            <span class="project-metric">线索闭环 · 双端通信</span>
           </a>
 
           <a class="project-card" aria-labelledby="card-oss-governance" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
@@ -205,11 +205,11 @@
             <span class="project-index">08</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3>系泊分析自动化测试平台</h3>
+                <h3>船舶系泊动力学自动化仿真测试平台</h3>
                 <span class="project-state">AUTOMATION</span>
               </div>
-              <p>承担用例管理、任务执行、监控与结果展示前端开发，通过 API 调用已有 Windows Python 桥触发 MAS.exe；编写 GUI RPA 脚本，实现 200 余条待覆盖用例中 180+ 条的自动化操作。</p>
-              <div class="tag-list"><span>Vue 3</span><span>TypeScript</span><span>RPA</span><span>桌面自动化</span></div>
+              <p>面向船舶海上运动与系泊受力仿真的验收级测试协同平台。负责基线对比、用例矩阵与动力学受力曲线呈现，打通 Web 平台与 Windows MAS 执行节点的状态通信；编写 GUI 自动化脚本覆盖 200 余条中的 180+ 条，接入定时回归。</p>
+              <div class="tag-list"><span>Vue 3</span><span>TypeScript</span><span>ECharts</span><span>PyAutoGUI</span></div>
             </div>
             <span class="project-metric">180+ Test Cases</span>
           </article>
@@ -296,14 +296,14 @@
           <article class="capability-card">
             <span>03 / REALTIME</span>
             <h3>跨端集成与自动化</h3>
-            <p>uni-app、AutoX.js、无障碍与 OCR、GUI RPA；具备 BLE 设备集成及 WalletConnect 多钱包支付实践。</p>
-            <div class="tag-list"><span>AutoX.js</span><span>RPA</span><span>Web3</span></div>
+            <p>uni-app、微信/支付宝小程序、JsSIP / WebRTC、MQTT 与 Android 原生双卡通道；WebView JSBridge、安全区适配与 BLE 硬件集成。</p>
+            <div class="tag-list"><span>uni-app</span><span>JsSIP / MQTT</span><span>BLE</span></div>
           </article>
           <article class="capability-card">
             <span>04 / AI</span>
-            <h3>AI 应用落地</h3>
-            <p>使用 Claude Code、Codex 辅助研发，开展 Skill 编排、MCP 接入、DeepSeek Harness 插件及多 Bot 工作台定制。</p>
-            <div class="tag-list"><span>Skill</span><span>MCP</span><span>DSH Bot</span></div>
+            <h3>质量保障与 AI 工程化</h3>
+            <p>Vitest / Jest、Vue Test Utils、Playwright / Cypress 与 GitLab CI 门禁；SSE 流式解析、JSON Schema 约束输出、Skill / MCP 扩展与多 Bot 工作台。</p>
+            <div class="tag-list"><span>Vitest / E2E</span><span>CI/CD</span><span>MCP</span></div>
           </article>
         </div>
       </section>
@@ -316,23 +316,23 @@
         <ol class="timeline">
           <li>
             <span>2019.10 — 2020.09</span>
-            <strong>河南乐易</strong>
-            <p>参与移动端与 Web 项目开发，完成业务页面、公共组件及接口联调，通过原生 Bridge 对接 Android / iOS 能力。</p>
+            <strong>河南乐易信息技术有限公司</strong>
+            <p>负责企业 Web 门户与后台管理系统的基础页面开发、组件复用与前后端数据联调。</p>
           </li>
           <li>
             <span>2020.09 — 2023.02</span>
             <strong>河南九嘉信息技术有限公司</strong>
-            <p>威海西洋参国企智慧农业 IoT、Three.js 3D 可视化、BLE 农机与艾灸硬件生态，多款 App 上架。</p>
+            <p>负责 Web 与移动端项目核心交付，打通 BLE 硬件通信协议，实现跨端设备控制、状态监听与数据可视化。</p>
           </li>
           <li>
             <span>2023.02 — 2024.08</span>
             <strong>河南力天大数据有限公司</strong>
-            <p>电网需求响应（DR）、可调节负荷与智慧守卫项目的移动端与后台开发，对接视频监控、告警及响应流程，参与组件建设与 Code Review。</p>
+            <p>主导前端公共组件库设计与规范文档建设，推进工程化、组件测试与标准化流程；参与物联网及大数据可视化大屏、智慧能源调度平台的性能调优与接口联调。</p>
           </li>
           <li>
-            <span>2025.01 — 至今</span>
+            <span>2024.10 — 至今</span>
             <strong>北京元启汇能科技有限公司</strong>
-            <p>承担金融投研、CRM 与工业测试前端开发，完成定制组件、性能优化、Android 原生集成与 MAS GUI 自动化交付。</p>
+            <p>负责金融投研、企业 CRM 与工业测试协同平台的核心前端架构、测试体系与跨端交付；落地自动化测试流水线、提示词规范与 MCP 工具接入。</p>
           </li>
         </ol>
       </section>

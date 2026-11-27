@@ -180,7 +180,7 @@ function createInfoPanelTexture() {
     const rows = [
       ['ROLE', 'FRONTEND ENGINEER', '#e2e8f0'],
       ['BASE', 'ZHENGZHOU · UTC+08', '#e2e8f0'],
-      ['EXP', '6+ YEARS', '#e2e8f0'],
+      ['EXP', '7 YEARS', '#e2e8f0'],
       ['MODE', 'OPEN TO WORK', '#34d399'],
     ]
     rows.forEach(([label, value, color], i) => {
