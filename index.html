@@ -27,7 +27,7 @@
         </span>
       </a>
       <nav class="site-nav od-cluster" aria-label="主导航">
-        <a href="#projects">精选项目</a>
+        <a href="#projects">项目经历</a>
         <a href="#writing">技术笔记</a>
         <a href="#stack">能力</a>
         <a href="#contact">联系我</a>
@@ -44,7 +44,7 @@
           <h1 id="hero-title">把复杂业务<br><em>做成真实产品。</em></h1>
           <p class="hero-summary">你好，我是 LewChaw（刘超）。前端开发工程师，深耕 Vue 生态、uni-app 跨端与 AI 工程化，专注金融投研、企业 CRM 与工业级测试协同平台的架构与自动化交付。</p>
           <div class="hero-actions od-cluster" aria-label="主要入口">
-            <a class="btn btn-primary" href="#projects">探索精选项目
+            <a class="btn btn-primary" href="#projects">查看项目经历
               <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg>
             </a>
             <a class="btn btn-secondary" href="https://lc19990308.github.io/portfolio/resume.pdf" target="_blank" rel="noopener noreferrer">查看简历
@@ -103,51 +103,96 @@
       <section class="section-block" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
           <p class="eyebrow">SELECTED WORK</p>
-          <h2 id="projects-title">八个代表项目</h2>
-          <p>不罗列全部经历，只保留能说明技术广度、工程复杂度和交付结果的项目。</p>
+          <h2 id="projects-title">项目经历</h2>
+          <p>点击「阅读项目细节」查看项目背景和逐条业绩。</p>
         </div>
 
         <div class="project-grid od-grid">
-          <a class="project-card" aria-labelledby="card-ys-research" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
-            <span class="project-index">01</span>
+          <article class="project-card" aria-labelledby="card-ys-research">
+            <span class="project-index" aria-hidden="true">01</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-ys-research">YS 金融智能投研平台</h3>
-                <span class="project-state">FRONTEND</span>
+                <h3 id="card-ys-research">YS 投研金融数据平台</h3>
+                <span class="project-state">2025.10 — 至今</span>
               </div>
-              <p>面向专业投资者的金融智能投研终端。前端一期独立开发，搭建 GitLab CI 质量门禁；基于 fetch + ReadableStream 实现 SSE 流式问答与会话恢复，用 Vitest / Playwright 保障核心链路；通过窗口抽稀与切片加载改善海量 K 线渲染。</p>
-              <div class="tag-list" aria-label="技术栈">
-                <span>Vue 3</span><span>ECharts</span><span>SSE</span><span>Vitest / Playwright</span>
-              </div>
+              <p>面向金融机构、咨询机构与企业的投研平台，涵盖金融行情、行业分析与专家智库。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue 3</span><span>ECharts</span><span>Vite</span><span>RAG</span><span>DeepSeek</span><span>Hermes</span><span>SSE</span><span>TTS</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>YS 投研金融数据平台是一套面向金融投资机构、管理咨询机构、企业战略决策层及专业研究机构的综合性金融研究服务平台，围绕金融市场分析、行业研究及专家智库服务构建业务体系，为客户提供金融信息获取、行业趋势研判和专项调研支持。</p>
+                <p>平台覆盖 17 个业务领域，涉及行业分析、外汇分析、期货交易分析等多个专业方向，提供多市场金融数据查询、行情监测、历史走势分析、K 线图表展示、行业数据分析及交易数据展示等功能，帮助用户从金融市场和产业发展等不同维度开展研究。</p>
+                <p>平台同时依托专业专家网络，整合来自政府机构、行业协会、研究机构及知名企业的专家资源，涵盖金融、地产、互联网、通信、能源、环保、医疗、半导体、汽车、制造业等多个行业领域。通过专家资料、从业背景、专业领域及研究方向等信息，为金融机构、咨询机构和企业提供多领域专家资源支持，满足客户在行业研究、市场调研、产业分析及战略决策等场景下的专业咨询需求。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>主导平台前端开发，覆盖 17 个业务领域、约 150 个业务页面，对接 185+ API，承担核心业务模块开发、公共组件建设及接口联调。</li>
+                  <li>封装 ECharts 图表组件及菜单栏、Banner、Swiper、侧边栏等公共组件，统一平台展示与交互规范，提高组件复用能力。</li>
+                  <li>针对金融投研大屏中多组 K 线图表并行展示导致的性能问题，通过减少图表实例、优化组件更新机制，降低重复渲染开销，改善页面渲染性能与交互体验。</li>
+                  <li>结合 Vite 模块分包优化首屏资源加载效率，重构历史业务代码，拆分职责混杂模块、清理冗余代码、降低模块间依赖耦合。</li>
+                  <li>参与金融投研 AI 应用建设，集成后端 RAG 知识库检索问答能力，接入 DeepSeek、Hermes 等大模型问答能力，完成前端交互功能开发。</li>
+                  <li>基于 SSE 实现 AI 问答流式消息展示，结合 TTS 实现语音播报，完善智能问答交互体验。</li>
+                  <li>参与专家库会议系统建设。</li>
+                </ol>
+              </details>
             </div>
-            <span class="project-metric">独立架构 · AI 问答</span>
-          </a>
+            <span class="project-metric">17 个业务领域 · 185+ API</span>
+          </article>
 
-          <a class="project-card" aria-labelledby="card-short-video" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
-            <span class="project-index">02</span>
+          <article class="project-card" aria-labelledby="card-short-video">
+            <span class="project-index" aria-hidden="true">02</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-short-video">短剧短视频 App</h3>
-                <span class="project-state">APP STORE</span>
+                <h3 id="card-short-video">天涯同行</h3>
+                <span class="project-state">2025.01 — 2025.06</span>
               </div>
-              <p>参与视频浏览及支付前端开发，通过 WalletConnect 接入 ETH、USDC、USDT，支持插件与 App 钱包、Binance 和 OKX 等入口；获取 txHash 后链上校验、轮询展示结果并上报后端。项目已上架 App Store。</p>
-              <div class="tag-list"><span>uni-app</span><span>WalletConnect</span><span>web3.js</span><span>多钱包支付</span></div>
+              <p>短剧与短视频跨端应用，覆盖 H5 和 iOS App，支持视频浏览、用户交互与数字资产支付。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>WalletConnect</span><span>Ethereum</span><span>Etherscan API</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>天涯同行是一款面向短剧、短视频内容消费场景的跨端应用，提供视频内容浏览、用户交互及数字资产支付等业务能力，覆盖H5 和 iOS App 两种终端。项目基于 uni-app 构建，通过统一业务逻辑与跨端适配，实现核心功能在不同终端的复用与交付。</p>
+                <p>项目支付体系基于 Ethereum（以太坊）区块链构建，集成 @walletconnect/web3modal 实现应用与主流 Web3 钱包的连接及交互，支持 ETH、USDC、USDT 等数字资产支付。用户可通过浏览器插件钱包及 Binance、OKX 等移动端钱包完成账户连接、交易授权和链上支付。支付流程涵盖钱包连接、交易参数构建、交易签名与广播、链上交易查询及支付结果校验。前端通过Etherscan API 获取链上交易信息，结合交易 Hash（txHash）和轮询机制跟踪交易状态，并将交易校验结果同步至业务后端，实现链上交易与业务订单状态的关联，形成完整的数字资产支付闭环。项目最终通过 App Store 审核并成功上架。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>跨端业务开发： 基于 uni-app 负责项目核心业务模块开发，完成视频浏览、用户交互及支付功能实现，针对 H5 和 iOS App不同运行环境处理 API 差异、页面跳转、组件兼容及交互适配，实现核心业务逻辑复用。</li>
+                  <li>Web3 钱包集成： 集成 @walletconnect/web3modal，实现 Ethereum 钱包连接及会话管理，完成钱包连接请求、账户信息获取、网络信息识别及连接状态维护，兼容浏览器插件钱包及 Binance、OKX 等移动端钱包唤起场景。</li>
+                  <li>Ethereum 链上支付： 基于 Ethereum 网络实现 ETH、USDC、USDT 多币种支付功能，根据不同币种的交易特性构建交易参数，通过钱包完成交易签名与广播，处理交易发起、用户授权、交易拒绝及异常状态等场景。</li>
+                  <li>链上交易查询与状态跟踪： 基于 Etherscan API 获取链上交易信息，通过 txHash 查询交易状态及相关数据，结合轮询机制持续跟踪交易确认进度，对交易结果进行判断与校验，向用户实时展示支付状态及结果。</li>
+                  <li>支付状态同步： 负责支付流程前后端联调，将 txHash 及链上交易校验结果同步至业务后端，配合完成业务订单状态更新，建立链上交易与业务订单之间的关联，实现支付流程可追踪、可核验。</li>
+                  <li>多端兼容与应用发布： 处理 H5 与 iOS App 环境下的钱包唤起、应用切换、页面跳转及返回等兼容性问题，参与 iOS App构建、调试与发布流程，协助项目通过 App Store 审核并正式上架。</li>
+                </ol>
+              </details>
             </div>
-            <span class="project-metric">Web3 Payments</span>
-          </a>
+            <span class="project-metric">已上架 App Store</span>
+          </article>
 
-          <a class="project-card" aria-labelledby="card-mbse" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
-            <span class="project-index">03</span>
+          <article class="project-card" aria-labelledby="card-mbse">
+            <span class="project-index" aria-hidden="true">03</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-mbse">MBSE 工业数据接口自动化测试平台</h3>
-                <span class="project-state">INDUSTRIAL</span>
+                <h3 id="card-mbse">MBSE 数据接口测试平台</h3>
+                <span class="project-state">2026.03 — 2026.06</span>
               </div>
-              <p>面向工业仿真软件的数据接口自动化校验平台，打通接口定义、Schema 校验、用例生成与脚本执行。参与整体前端开发，落地基于 JSON Schema 强约束的提示词工程与「模型生成 → 人工审核 → 入库」闭环。</p>
-              <div class="tag-list"><span>Vue 3</span><span>JSON Schema</span><span>Prompt Engineering</span><span>Vitest</span></div>
+              <p>对接 CATIA、OpenModelica 等工业仿真软件，提供接口定义、用例设计、执行监控与结果追溯。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue 3</span><span>TypeScript</span><span>ECharts 6</span><span>WebSocket</span><span>Redis Pub/Sub</span><span>Qwen 14B</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>面向 MBSE 工业仿真场景的数据接口测试平台，对接 CATIA、OpenModelica 等工业仿真软件，提供接口定义、测试用例设计、任务执行、实时监控、结果分析及 AI 辅助测试用例生成等功能，实现测试过程管理与结果追溯。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>独立承担平台前端开发，完成接口定义、用例设计、执行监控等 12 个业务模块。</li>
+                  <li>基于 WebSocket 实现前端实时通信，接收后端 Redis Pub/Sub 订阅服务推送的测试执行进度、运行日志及结果数据，实现测试过程实时展示。</li>
+                  <li>基于 ECharts 6 搭建项目仪表板、执行趋势及性能指标看板，展示接口响应时间、QPS、成功率等数据。</li>
+                  <li>基于 Qwen 14B 小模型构建 AI 辅助测试用例生成工作流，负责 Prompt 设计与迭代优化，整理大量已验证的高质量测试用例作为参考样本，结合接口定义、业务规则及历史数据构建生成上下文。</li>
+                  <li>建立结构化 JSON 输出约束，对模型生成结果进行格式与字段校验，并对生成的 Python 验证脚本进行语法检查。</li>
+                  <li>针对模型幻觉、用例质量及重复生成问题，持续优化 Prompt、参考样本及上下文约束，提升生成结果的准确性与可用性。</li>
+                  <li>建立人工审核与入库流程，实现接口定义、测试用例、执行结果及缺陷的全链路追溯。</li>
+                </ol>
+              </details>
             </div>
-            <span class="project-metric">HITL 审核闭环</span>
-          </a>
+            <span class="project-metric">人工审核闭环</span>
+          </article>
 
           <a class="project-card" aria-labelledby="card-ship-software" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
             <span class="project-index">04</span>
@@ -162,18 +207,34 @@
             <span class="project-metric">3.5 Weeks</span>
           </a>
 
-          <a class="project-card" aria-labelledby="card-xingyuan-crm" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
-            <span class="project-index">05</span>
+          <article class="project-card" aria-labelledby="card-xingyuan-crm">
+            <span class="project-index" aria-hidden="true">05</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3 id="card-xingyuan-crm">星源企业级电销 CRM（Web + App）</h3>
-                <span class="project-state">PUBLISHED</span>
+                <h3 id="card-xingyuan-crm">星源 CRM 移动端</h3>
+                <span class="project-state">2025.05 — 2025.12</span>
               </div>
-              <p>双端统一线索生命周期：公海池流转、动态分配与跟进转客。Web 端封装 JsSIP 软电话并打通话单与录音回放；App 端 MQTT 信令 + Android 原生双卡选卡外呼，弱网下静默重试保障话单与录音不丢失。</p>
-              <div class="tag-list"><span>Vue 3</span><span>uni-app</span><span>JsSIP</span><span>MQTT</span></div>
+              <p>面向电销业务的 Android App 和 Web 管理平台，覆盖客户线索、自动外呼、通话录音、AI 语音分析、销售转化和充值续费。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>MQTT</span><span>Android</span><span>SIP.js</span><span>ECharts</span><span>AntV G2</span><span>支付宝</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>面向电销业务打造的一体化 CRM 管理平台，覆盖客户线索管理、自动化外呼、通话录音、AI 语音分析、线索流转、销售转化分析及在线充值续费等核心业务场景。系统采用 Android App 与 Web 多端协同架构，通过 MQTT 实现 Web 端呼叫指令下发与移动端自动拨号联动，结合 Android 原生插件及 SIP 实时通信技术，实现跨端呼叫控制、通话状态监控与录音自动回传。同时引入 AI 语音分析能力，对通话录音进行识别与分析，提取客户意向信息并生成销售线索，结合 CRM 线索分配、跟进及流转机制，构建从客户触达、智能外呼、意向识别到销售转化的数据闭环。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>多端业务建设： 负责 CRM 系统 Android App 与 Web 端核心业务开发，完成客户线索管理、自动外呼、通话录音、线索流转及业务数据分析等功能，推动系统正式上线，App 已上架华为、小米及应用宝。</li>
+                  <li>跨端自动化呼叫： 基于 MQTT 实现 Web 端与 Android App 的消息通信，支持 Web 发起呼叫指令、指定销售人员移动端接收消息并自动拨号，实现跨端外呼协同。</li>
+                  <li>Android 原生能力集成： 基于原生插件接入 Android 无障碍服务，实现通话状态及录音状态监听，适配 Xiaomi、OPPO、vivo、Huawei 等主流设备，并实现录音文件自动回传及遗漏录音补偿机制。</li>
+                  <li>浏览器软电话： 基于 SIP.js 实现 Web 端软电话功能，支持分机注册、通话状态监控及回音测试，拓展浏览器端直接外呼能力。</li>
+                  <li>AI 语音分析与线索流转： 对接 AI 语音分析业务流程，实现通话录音分析结果与客户线索关联，支持客户意向提取、线索生成及后续分配流转，打通从客户触达到销售转化的业务链路。</li>
+                  <li>海量数据性能优化： 针对大规模客户线索管理场景，自主实现虚拟滚动、批量防抖及乐观更新等优化策略，改善大数据量列表的渲染性能与交互体验。</li>
+                  <li>业务数据可视化： 基于 ECharts 与 AntV G2 搭建区域销售转化漏斗及业务分析图表，为销售管理和区域业务分析提供数据支持。</li>
+                  <li>支付业务闭环： 对接支付宝充值与续费流程，实现账户充值、业务续费及支付结果反馈，完善平台商业化业务链路。</li>
+                </ol>
+              </details>
             </div>
             <span class="project-metric">线索闭环 · 双端通信</span>
-          </a>
+          </article>
 
           <a class="project-card" aria-labelledby="card-oss-governance" href="https://lc19990308.github.io/portfolio/#projects" target="_blank" rel="noreferrer">
             <span class="project-index">06</span>
@@ -201,17 +262,307 @@
             <span class="project-metric">2 × S3000</span>
           </article>
 
-          <article class="project-card">
-            <span class="project-index">08</span>
+          <article class="project-card" aria-labelledby="card-mooring-check">
+            <span class="project-index" aria-hidden="true">08</span>
             <div class="project-content">
               <div class="project-title-line">
-                <h3>船舶系泊动力学自动化仿真测试平台</h3>
-                <span class="project-state">AUTOMATION</span>
+                <h3 id="card-mooring-check">系泊分析自动化测试平台</h3>
+                <span class="project-state">2026.08 — 2026.10</span>
               </div>
-              <p>面向船舶海上运动与系泊受力仿真的验收级测试协同平台。负责基线对比、用例矩阵与动力学受力曲线呈现，打通 Web 平台与 Windows MAS 执行节点的状态通信；编写 GUI 自动化脚本覆盖 200 余条中的 180+ 条，接入定时回归。</p>
-              <div class="tag-list"><span>Vue 3</span><span>TypeScript</span><span>ECharts</span><span>PyAutoGUI</span></div>
+              <p>面向国产系泊分析软件 MAS 的测试平台，统一管理测试用例、任务执行、进度及结果。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue 3</span><span>TypeScript</span><span>Naive UI</span><span>REST API</span><span>Python</span><span>RPA</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>面向国产自主研发的系泊分析软件（MAS），建设配套的自动化测试管理平台。系统采用 Linux + Windows Server 跨平台协同架构，Web 平台部署于 Linux 服务器，通过 HTTP REST API 与 Windows Server 上的桥接服务进行通信，由桥接服务主动拉取测试任务并驱动 MAS.exe 执行自动化分析，完成测试任务下发、执行状态同步、测试结果回传及集中展示，构建完整的自动化测试闭环，提升国产专业工程软件的测试效率与质量保障能力。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>负责平台前端开发，完成测试用例管理、任务执行、进度监控及测试结果展示等核心业务功能。</li>
+                  <li>通过 API 调用 Windows 端 Python 桥接程序，触发 MAS.exe 系泊分析软件执行自动化测试任务。</li>
+                  <li>针对原有流程中未覆盖操作方案的 200 余条测试用例，使用 Python 及 GUI 自动化库编写 RPA 操作脚本，实现其中 180+ 条用例的自动化操作。</li>
+                  <li>打通 Web 平台任务调度与 Windows 桌面软件执行流程，减少重复人工操作，提高测试执行效率。</li>
+                </ol>
+              </details>
             </div>
-            <span class="project-metric">180+ Test Cases</span>
+            <span class="project-metric">180+ 条用例自动化</span>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-demand-response">
+            <span class="project-index" aria-hidden="true">09</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-demand-response">需求响应 2–6 期</h3>
+                <span class="project-state">2023.05 — 2024.10</span>
+              </div>
+              <p>电力需求侧管理平台，支持供电侧和用电企业进行线上签约、事件发布及反馈。</p>
+              <div class="tag-list" aria-label="技术栈"><span>qiankun</span><span>微前端</span><span>线上签约</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>需求响应系统是一套面向电力需求侧管理的业务平台，主要用于电力用户参与电网需求响应活动。当电力供应紧张、电力市场价格波动或电网运行可靠性受到影响时，供电侧通过发布需求响应事件、价格信号及负荷调节通知，引导电力用户调整用电计划，减少或转移特定时段的用电负荷，以缓解电网供需压力，保障电力系统稳定运行。</p>
+                <p>平台围绕需求响应业务流程，提供合同模板管理、线上签约、响应事件管理、事件通知下发、活动邀请及用户反馈等功能，支持供电侧、地市单位、集成商与电力用户之间的业务协同，实现需求响应活动从合同签署、事件发布到用户反馈的流程化管理。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>负责需求响应系统2—6期前端迭代开发，参与大型存量系统的架构改造、代码治理及核心业务功能建设。</li>
+                  <li>针对原有项目体量庞大、模块耦合度高、迭代维护成本较高等问题，引入 qiankun 微前端架构，采用渐进式改造策略，保留核心业务模块，将新增业务及非核心存量模块逐步拆分为独立子应用，实现新旧业务模块统一集成与协同运行，降低系统改造风险及跨模块维护成本。</li>
+                  <li>针对历史代码冗余、模块职责混杂等问题，对部分业务模块进行重构与代码优化，梳理模块依赖关系，改善代码结构及可维护性。</li>
+                  <li>优化项目构建配置与资源组织方式，控制构建产物体积，改善首屏资源加载效率，提升系统访问体验。</li>
+                  <li>负责线上签约模块开发，基于合同模板实现合同生成、三方在线签署及签约状态管理，推动传统线下签约流程线上化。</li>
+                  <li>负责需求响应事件管理、事件下发及活动反馈等核心业务模块开发，实现事件创建、通知分发、处理跟踪及用户反馈等业务流程。</li>
+                  <li>负责项目版本打包、功能测试及上线发布，保障多期版本迭代交付。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-zhihui">
+            <span class="project-index" aria-hidden="true">10</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-zhihui">智慧守卫系统 1–2 期</h3>
+                <span class="project-state">2023.02 — 2023.05</span>
+              </div>
+              <p>面向园区和办公区域的安防系统，支持人脸识别、门禁、视频监控和告警。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue 2</span><span>Element UI</span><span>uni-app</span><span>WebRTC</span><span>RTSP</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>智慧守卫系统是一套面向企业园区及办公区域的智能安防管理平台，通过人脸识别、智能门禁、视频监控及异常告警等功能，实现园区人员通行管理与安全监控一体化。系统支持人员信息录入、人脸信息管理、通行权限配置及分组管理，可根据不同人员、区域和业务场景设置差异化通行规则。同时对接海康摄像头及闸机设备，实现园区及办公区域的视频监控、实时画面查看、录像回放和异常行为抓拍。系统通过告警日志记录异常事件，为园区日常安防管理及事件追溯提供支持。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>负责智慧守卫系统一期、二期前端开发，完成 Web 端及移动端核心业务功能建设。</li>
+                  <li>负责人员管理、通行权限配置、加班审批、设备管理、实时监控及告警日志等核心模块开发。</li>
+                  <li>负责海康摄像头视频监控功能对接，基于 WebRTC 实现 RTSP 视频流接入与实时播放，改善视频监控延迟问题。</li>
+                  <li>梳理并优化项目冗余代码及资源依赖，提升项目构建效率，减小打包体积。</li>
+                  <li>负责项目版本打包、功能测试及上线发布，保障版本迭代与交付质量。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-health">
+            <span class="project-index" aria-hidden="true">11</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-health">象艾益家 1–4 期</h3>
+                <span class="project-state">2022.06 — 2023.01</span>
+              </div>
+              <p>养生移动应用，包含养生知识、商城、AI 舌诊和智能艾灸设备控制。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>uView 2.0</span><span>ColorUI</span><span>uECharts</span><span>BLE</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>象艾益家是一款面向大健康及养生服务领域的综合性移动应用，基于 uni-app 构建，围绕健康知识传播、养生产品销售、AI 舌诊分析及智能硬件控制等业务场景，为用户提供一站式健康管理服务。</p>
+                <p>项目涵盖养生知识分享、健康内容管理、养生商城、AI 舌诊、个性化养生方案及智能艾灸设备控制等核心业务模块。其中，AI舌诊模块通过用户上传舌象照片，结合 AI 分析能力生成健康分析报告；智能硬件模块通过 Bluetooth Low Energy（BLE）低功耗蓝牙技术，实现移动端与艾灸设备之间的连接和数据交互，支持设备状态获取及远程控制等功能。</p>
+                <p>项目采用 uni-app 实现跨端业务开发，结合 uView 2.0、ColorUI 等 UI 组件体系构建移动端交互界面，使用 uECharts 实现业务数据可视化。通过模块化开发、蓝牙通信封装及图片资源优化，提升应用的运行性能、代码可维护性和用户体验。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>跨端业务开发： 基于 uni-app 负责移动端核心业务模块开发，使用 uView 2.0、ColorUI 完成页面组件搭建及交互开发，覆盖养生知识、商城、AI 舌诊、个人健康管理等业务场景，处理不同运行环境下的兼容性问题。</li>
+                  <li>BLE 蓝牙硬件对接： 负责移动端与智能艾灸设备的低功耗蓝牙通信对接，基于 Bluetooth LE 实现蓝牙设备扫描、发现、连接、服务与特征值获取、数据读写及设备断开等通信流程，实现移动端与硬件设备之间的数据交互。</li>
+                  <li>智能设备控制： 对接艾灸设备通信协议，根据硬件设备的数据交互规范完成指令组装、数据发送及设备响应处理，实现移动端对智能设备的交互控制，提升传统养生设备的智能化使用体验。</li>
+                  <li>AI 舌诊业务开发： 负责 AI 舌诊相关移动端功能开发，实现舌象照片上传、图片处理、分析结果展示及健康报告页面交互，完成与后端 AI 分析服务的接口对接。</li>
+                  <li>数据可视化： 基于 uECharts 实现业务数据可视化展示，将健康管理及相关业务数据通过图表形式呈现，提升数据展示的直观性和用户信息获取效率。</li>
+                  <li>图片资源优化： 针对用户上传及业务展示中的图片资源进行压缩处理，优化图片体积和加载效率，减少网络传输及存储开销，改善移动端弱网环境下的页面加载体验。</li>
+                  <li>工程架构优化： 对项目公共业务逻辑及组件进行模块化整理，降低模块之间的代码耦合度，优化公共方法复用及代码组织结构，提高项目的可维护性与后续迭代效率。</li>
+                  <li>项目交付与文档维护： 使用 HBuilderX 进行项目开发与调试，借助 Postman 完成接口联调及功能验证，编写项目功能及操作相关文档，协助项目持续迭代和交付。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-smart-farm-machinery">
+            <span class="project-index" aria-hidden="true">12</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-smart-farm-machinery">智慧农机</h3>
+                <span class="project-state">2022.06 — 2022.10</span>
+              </div>
+              <p>移动端 App 用于控制农业机械与查看 ECU 运行状态。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>uni-ui</span><span>MoeTcp</span><span>TCP Socket</span><span>HEX</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>智慧农机是一套面向现代农业生产场景的智能化农机控制系统，通过移动端 App 与农业机械电子控制单元（ECU）建立通信，实现农机设备远程控制、运行状态监控及控制指令交互。项目基于 uni-app 构建移动端应用，采用 TCP Socket 通信方式建立客户端与服务端之间的长连接，按照自定义设备通信协议完成控制指令下发及设备运行数据回传，实现移动端与农机 ECU 之间的数据交互。</p>
+                <p>项目涉及 TCP 长连接管理、心跳机制、断线重连、HEX 十六进制数据组装与解析等通信功能。通过 COMTool 模拟 TCP Server 服务端搭建测试环境，验证通信协议及数据收发流程，配合硬件团队完成 ECU 设备联调，构建从移动端操作、指令传输到设备响应及状态反馈的完整控制链路。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>跨端应用开发： 基于 uni-app 负责智慧农机移动端 App 核心功能开发，使用 uni-ui 构建业务页面及交互组件，实现农机设备控制、运行状态展示及相关业务操作功能。</li>
+                  <li>TCP 长连接开发： 基于 MoeTcp 插件实现 TCP Client 客户端通信，负责服务端连接建立、连接状态管理及数据收发，实现移动端与农机 ECU 通信服务之间的长连接交互。</li>
+                  <li>通信连接管理： 实现 TCP 心跳机制及断线重连逻辑，维护客户端连接状态，处理网络异常、连接中断及重新连接等场景，保障设备通信链路的持续可用性。</li>
+                  <li>自定义通信协议实现： 根据农机 ECU 通信协议及硬件接口文档，完成控制指令的 HEX 十六进制数据组装，按照协议规范设置指令字节、数据位及相关字段，确保控制指令符合设备通信要求。</li>
+                  <li>HEX 数据解析： 对 TCP 接收的十六进制数据进行转换与解析，根据设备通信协议提取指令类型、设备状态及业务数据，将底层通信数据转换为前端可识别的业务数据，实现设备状态的实时展示。</li>
+                  <li>农机硬件联调： 与硬件开发团队协作完成移动端与 ECU 的通信对接，针对不同控制功能进行指令发送、数据接收及执行结果验证，排查通信协议及数据交互过程中的异常问题。</li>
+                  <li>通信模拟测试： 使用 COMTool 模拟 TCP Server 服务端，搭建客户端与服务端通信测试环境，模拟控制指令收发、HEX 数据回传及异常通信场景，验证 TCP 通信流程与协议解析的正确性。</li>
+                  <li>项目文档与交付： 编写农机控制操作手册、通信接口文档及技术说明，整理控制指令与数据协议，为后续硬件联调、功能维护及项目迭代提供技术支持。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-smart-device-service">
+            <span class="project-index" aria-hidden="true">13</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-smart-device-service">智能设备服务系统</h3>
+                <span class="project-state">2022.01 — 2022.07</span>
+              </div>
+              <p>物联网设备管理应用，支持场所、设备、自动任务、订单和告警。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>ColorUI</span><span>uView 1.0</span><span>uCharts</span><span>Element UI</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>物联网智能设备服务的 APP ，它提供了全面的设备管理功能，包括场所创建、设备添加、状态监测和维护等。同时，该 APP 还支持任务自动化控制和告警通知，以及灵活的权限管理，确保用户操作安全并可追溯。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>场所管理：创建和管理场所，部署传感器、农机、摄像头等硬件设备。</li>
+                  <li>设备管理：建立设备类目，监控设备状态，确保运行正常，及时响应设备故障。</li>
+                  <li>任务管理：编程自动化任务，实现设备根据不同场景的自动控制。</li>
+                  <li>订单管理：处理用户订单，执行核销和用户与集成商绑定。</li>
+                  <li>告警管理：监控设备状态，生成告警日志，并通过通知或短信通报问题。</li>
+                  <li>权限管理：设定角色权限，控制资源访问，记录操作日志。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-hotel-management">
+            <span class="project-index" aria-hidden="true">14</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-hotel-management">华盟汇管家 3–4 期</h3>
+                <span class="project-state">2021.08 — 2021.12</span>
+              </div>
+              <p>面向酒店和集成商的协同运营平台，涵盖场所、资源、订单和客服。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>ColorUI</span><span>uView 1.0</span><span>Element UI</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>华盟汇管家是一款面向奢华酒店及酒店服务商的综合性业务管理平台，旨在为酒店、集成商及服务团队提供一站式业务协同与运营管理服务，降低多方沟通成本，提升酒店资源管理及业务处理效率。</p>
+                <p>项目采用 uni-app 构建移动端应用，结合 Element UI 开发管理端业务界面，围绕集成商管理、场所资源管理、订单核销、客服服务及权限管理等核心业务场景，构建覆盖业务申请、审核、资源配置、订单处理及运营管理的完整业务流程。平台通过多角色权限控制及业务数据关联，实现用户、集成商、酒店场所与订单之间的业务协同，满足不同业务角色的日常运营及管理需求。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>跨端业务开发： 基于 uni-app 负责移动端核心业务模块开发，使用 ColorUI、uView 1.0 构建页面组件及交互界面，结合Element UI 完成管理端业务功能开发，处理不同终端的页面适配及组件兼容问题。</li>
+                  <li>集成商管理： 负责集成商业务模块开发，实现集成商资料维护、入驻申请审核、提现申请处理及订单核销等功能，完善集成商业务管理流程。</li>
+                  <li>场所资源管理： 负责场所管理模块开发，支持集成商创建、编辑及维护不同类型的场所资源，包括客房、宴会厅等，实现场所信息配置及业务数据管理。</li>
+                  <li>订单管理与核销： 负责订单业务功能开发，实现订单查询、详情展示、订单核销及相关状态流转，建立用户、集成商与订单之间的业务关联，保障订单处理流程的完整性。</li>
+                  <li>多角色权限管理： 参与平台权限管理模块开发，根据不同业务角色及操作范围实现页面访问和功能权限控制，配合操作日志记录及业务操作管理，提升平台管理的规范性。</li>
+                  <li>客服业务支持： 负责客服相关业务功能开发，实现用户与服务人员之间的一对一沟通及业务支持，辅助处理订单咨询和活动服务过程中的问题。</li>
+                  <li>组件复用与性能优化： 对项目中重复使用的业务组件及公共方法进行抽离和封装，提高代码复用率；针对图片及静态资源进行压缩优化，减少资源加载开销，改善页面响应速度。</li>
+                  <li>代码质量与项目维护： 参与团队 Code Review，检查代码规范及业务逻辑实现，及时排查和处理线上问题，持续优化项目代码结构及功能体验，保障系统稳定运行。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-agriculture">
+            <span class="project-index" aria-hidden="true">15</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-agriculture">威海智慧农业园 1–5 期</h3>
+                <span class="project-state">2020.09 — 2021.07</span>
+              </div>
+              <p>面向西洋参种植的数字化平台，展示农业园区、地块、生长环境和市场价格。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue</span><span>ECharts</span><span>Three.js</span><span>天地图</span><span>GIS</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>威海文登西洋参智慧农业项目，是一套面向现代农业种植场景的数字化管理与智慧农业可视化平台。项目通过部署农业物联网设备，采集农田摄像头、土壤温湿度及土壤墒情等传感器数据，对不同地块的种植环境及生长状况进行监测与分析，为西洋参种植提供数据支撑及差异化培育方案。</p>
+                <p>平台结合地理信息系统（GIS）、三维可视化及数字孪生技术，对农业园区进行数字化建模与场景展示，实现园区地理位置、地块分布、环境监测数据及农业生产信息的可视化呈现。同时整合西洋参市场交易价格等业务数据，为种植管理、农业生产及市场信息分析提供统一的数据展示平台。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>前端架构与业务开发： 基于 Vue 全家桶负责项目核心前端模块开发，根据产品需求进行页面结构设计、组件拆分及业务交互方案设计，完成农业园区管理及数据展示等功能开发。</li>
+                  <li>数字孪生可视化： 基于 Three.js 参与农业园区三维场景及数字孪生模型的前端展示与交互开发，实现农业园区空间场景的可视化呈现，辅助用户直观了解园区及地块分布情况。</li>
+                  <li>GIS 地图集成： 集成天地图，实现农业园区地理信息展示及地图交互，将地块位置、园区空间信息与业务数据进行关联，提供地理空间维度的农业信息展示能力。</li>
+                  <li>农业物联网数据展示： 对接后端农业物联网数据接口，获取摄像头、土壤温湿度及土壤墒情等设备采集数据，实现农业环境监测数据的动态展示，为地块种植环境分析提供数据支撑。</li>
+                  <li>数据可视化开发： 基于 ECharts 实现农业环境监测、生产管理及市场交易价格等业务数据的图表展示，将多维度农业数据进行可视化处理，提升平台的数据分析与展示能力。</li>
+                  <li>全景场景展示： 参与农业园区全景图展示功能开发，将园区实际场景与数字化管理平台结合，丰富园区可视化展示方式。</li>
+                  <li>多源业务数据整合： 对接农业生产、地块信息及市场交易价格等业务接口，实现不同业务数据的统一展示与交互，提升农业园区信息管理效率。</li>
+                  <li>项目维护与迭代： 负责前端功能维护、接口联调及问题排查，配合产品和后端团队完成多期版本迭代，保障项目功能持续交付。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-jingxi-device">
+            <span class="project-index" aria-hidden="true">16</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-jingxi-device">静熹设备</h3>
+                <span class="project-state">2020.06 — 2020.08</span>
+              </div>
+              <p>面向共享健康设备的微信小程序，支持扫码使用、订单支付和设备运营。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>微信小程序</span><span>uView</span><span>ColorUI</span><span>BLE</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>静熹设备是一款基于微信小程序的共享健康设备服务平台，主要面向共享痛风治疗仪及按摩椅等智能健康设备的使用和运营场景。用户通过微信扫码进入小程序，完成设备识别、订单支付及设备连接后即可使用相关健康服务。</p>
+                <p>平台围绕共享设备运营构建多角色业务体系，涵盖普通用户、设备投资人及代理人等角色，支持设备绑定、设备投放、订单管理及收益分红等业务。投资人通过购买并绑定设备，将设备投放至合作商家获取收益；代理人通过发展投资人参与平台分红，实现共享设备的运营与推广管理。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>小程序业务开发： 基于 uni-app 负责共享设备小程序核心业务模块开发，使用 uView 2.0、ColorUI 构建移动端页面及交互组件，实现设备使用、订单管理、用户中心等功能。</li>
+                  <li>扫码设备识别： 实现微信扫码进入小程序后的设备识别及业务参数处理，建立用户与目标设备之间的业务关联，为后续支付及设备使用流程提供支持。</li>
+                  <li>设备使用流程： 负责设备使用相关业务开发，完成设备识别、订单支付及设备连接等流程的前端交互与接口对接。</li>
+                  <li>BLE 蓝牙对接： 基于 Bluetooth LE 实现移动端与智能设备之间的蓝牙通信，完成设备扫描、连接及数据交互等功能，配合硬件团队进行设备联调。</li>
+                  <li>多角色业务管理： 参与用户、投资人及代理人等多角色业务模块开发，实现设备绑定、投资人管理、代理关系及相关业务数据展示。</li>
+                  <li>收益与订单管理： 完成设备订单、投资收益及分红相关页面开发，对接后端业务接口，实现订单信息和收益数据的可视化展示。</li>
+                  <li>项目维护与优化： 负责前端功能维护、接口联调及问题排查，持续优化页面交互和业务操作流程</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-ginseng-app">
+            <span class="project-index" aria-hidden="true">17</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-ginseng-app">道地西洋参 App</h3>
+                <span class="project-state">2020.03 — 2020.06</span>
+              </div>
+              <p>面向西洋参种植户的农业知识交流与专家答疑应用。</p>
+              <div class="tag-list" aria-label="技术栈"><span>uni-app</span><span>ColorUI</span><span>uView 1.0</span><span>uCharts</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>道地西洋参 APP 是道地参业面向西洋参种植产业打造的农业交流与知识服务平台，主要服务于西洋参种植户及农业从业者。平台围绕西洋参种植技术交流、农业经验分享及专家在线答疑等场景，为种植户提供专业知识获取和经验交流渠道，促进农业种植经验传播及产业信息共享。</p>
+                <p>项目基于 uni-app 构建移动端应用，结合 ColorUI、uView 组件体系完成移动端页面开发，围绕西洋参种植知识、用户交流、专家答疑及个人中心等业务场景，构建农业知识分享与互动交流平台。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>移动端应用开发： 基于 uni-app 负责 APP 核心业务模块开发，使用 ColorUI、uView 1.0 完成页面布局、组件封装及交互功能实现。</li>
+                  <li>农业知识模块： 负责西洋参种植知识相关页面开发，实现农业知识内容展示、分类浏览及详情阅读等功能。</li>
+                  <li>用户交流模块： 参与农业经验分享及用户互动功能开发，完成相关业务页面及接口对接，支持种植户之间的信息交流。</li>
+                  <li>专家答疑模块： 负责专家在线答疑相关前端功能开发，实现问题展示、详情交互及答疑信息呈现。</li>
+                  <li>数据可视化： 基于 uCharts 实现相关业务数据图表展示，提升移动端数据展示的直观性。</li>
+                  <li>接口联调与项目维护： 根据产品需求完成前端功能开发及接口联调，持续处理项目兼容性问题和功能优化，保障项目稳定运行。</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="card-injury-prevention">
+            <span class="project-index" aria-hidden="true">18</span>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3 id="card-injury-prevention">威海市工伤预防服务系统 1–2 期</h3>
+                <span class="project-state">2019.12 — 2020.03</span>
+              </div>
+              <p>面向威海市工伤预防宣传、政策与公众服务的政务平台。</p>
+              <div class="tag-list" aria-label="技术栈"><span>Vue</span><span>ECharts</span><span>WOW.js</span></div>
+              <details class="project-details">
+                <summary>阅读项目细节</summary>
+                <h4>项目背景</h4>
+                <p>威海市工伤预防服务系统是面向威海市人力资源和社会保障相关业务建设的政务服务平台，旨在推动工伤保险工作从传统的事后赔偿向事前预防转变，通过数字化手段开展工伤预防宣传、知识普及及相关业务服务。</p>
+                <p>平台围绕工伤预防知识宣传、政策信息展示及数据可视化等业务场景，为企业、职工及社会公众提供工伤预防相关信息服务。项目通过图表展示、动态页面交互及专题内容呈现，提升工伤预防知识的传播效率和公众参与度。</p>
+                <h4>业绩与交付</h4>
+                <ol>
+                  <li>前端业务开发： 基于 Vue 全家桶负责项目核心页面及业务模块开发，根据产品需求进行页面结构设计、组件拆分及前端交互方案实现。</li>
+                  <li>政务信息展示： 负责工伤预防政策、宣传内容及相关业务信息页面开发，实现信息分类展示、内容详情及页面交互等功能。</li>
+                  <li>数据可视化： 基于 ECharts 实现工伤预防相关业务数据图表展示，将统计数据转化为直观的可视化内容，辅助用户了解工伤预防相关信息。</li>
+                  <li>页面动态交互： 使用 WOW.js 实现页面滚动动画及动态展示效果，提升专题页面的视觉表现和用户浏览体验。</li>
+                  <li>接口联调： 对接后端业务接口，完成数据请求、页面渲染及交互逻辑开发，保障前后端业务流程正常运行。</li>
+                  <li>项目维护与迭代： 参与项目 1-2 期功能开发及后续维护，处理页面兼容性、交互及数据展示问题，保障项目持续交付。</li>
+                </ol>
+              </details>
+            </div>
           </article>
         </div>
       </section>
@@ -296,8 +647,8 @@
           <article class="capability-card">
             <span>03 / REALTIME</span>
             <h3>跨端集成与自动化</h3>
-            <p>uni-app、微信/支付宝小程序、JsSIP / WebRTC、MQTT 与 Android 原生双卡通道；WebView JSBridge、安全区适配与 BLE 硬件集成。</p>
-            <div class="tag-list"><span>uni-app</span><span>JsSIP / MQTT</span><span>BLE</span></div>
+            <p>uni-app、微信/支付宝小程序、SIP.js / WebRTC、MQTT 与 Android 原生双卡通道；WebView JSBridge、安全区适配与 BLE 硬件集成。</p>
+            <div class="tag-list"><span>uni-app</span><span>SIP.js / MQTT</span><span>BLE</span></div>
           </article>
           <article class="capability-card">
             <span>04 / AI</span>
@@ -316,7 +667,7 @@
         <ol class="timeline">
           <li>
             <span>2019.10 — 2020.09</span>
-            <strong>河南乐易信息技术有限公司</strong>
+            <strong>河南乐易信息技术有限公司（实习）</strong>
             <p>负责企业 Web 门户与后台管理系统的基础页面开发、组件复用与前后端数据联调。</p>
           </li>
           <li>
@@ -325,12 +676,12 @@
             <p>负责 Web 与移动端项目核心交付，打通 BLE 硬件通信协议，实现跨端设备控制、状态监听与数据可视化。</p>
           </li>
           <li>
-            <span>2023.02 — 2024.08</span>
+            <span>2023.02 — 2024.11</span>
             <strong>河南力天大数据有限公司</strong>
             <p>主导前端公共组件库设计与规范文档建设，推进工程化、组件测试与标准化流程；参与物联网及大数据可视化大屏、智慧能源调度平台的性能调优与接口联调。</p>
           </li>
           <li>
-            <span>2024.10 — 至今</span>
+            <span>2025.01 — 至今</span>
             <strong>北京元启汇能科技有限公司</strong>
             <p>负责金融投研、企业 CRM 与工业测试协同平台的核心前端架构、测试体系与跨端交付；落地自动化测试流水线、提示词规范与 MCP 工具接入。</p>
           </li>

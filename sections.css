@@ -20,6 +20,12 @@
 .project-title-line h3 { margin: 0; font-size: clamp(18px, 1.2vw, 28px); font-weight: 500; line-height: 1.6; letter-spacing: -.025em; text-wrap: balance; }
 .project-state { flex: 0 0 auto; padding-top: 7px; color: var(--muted); font-family: var(--font-mono); font-size: 9px; letter-spacing: .07em; }
 .project-card p { max-width: 43em; margin: 16px 0 22px; color: var(--text-soft); font-size: clamp(13px, .8vw, 17px); line-height: 1.9; }
+.project-details { margin-top: 18px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.project-details summary { min-height: 44px; padding: 12px 0; color: var(--cyan); font-size: 14px; cursor: pointer; }
+.project-details h4 { margin: 16px 0 8px; font-size: 15px; font-weight: 600; }
+.project-details p { margin: 0 0 12px; }
+.project-details ol { margin: 0; padding-inline-start: 1.5em; color: var(--text-soft); font-size: clamp(13px, .8vw, 17px); line-height: 1.9; }
+.project-details li + li { margin-top: 8px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
 .tag-list span { padding: 4px 8px; color: var(--muted); background: var(--surface-strong); border-radius: 4px; font-family: var(--font-mono); font-size: 10px; line-height: 1.6; }
 .project-metric { position: relative; z-index: 1; grid-column: 2; align-self: end; color: var(--cyan); font-family: var(--font-display); font-size: clamp(24px, 1.8vw, 40px); font-weight: 500; line-height: 1.3; font-variant-numeric: tabular-nums; }
