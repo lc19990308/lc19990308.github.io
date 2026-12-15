@@ -355,6 +355,12 @@ h3 { font-size: var(--text-xl); line-height: 1.35; }
   color: var(--fg-2);
   font-size: var(--text-sm);
 }
+.project-details { margin-block-start: var(--space-2); border-block-start: 1px solid var(--border); overflow-wrap: anywhere; }
+.project-details summary { min-height: 44px; padding-block: var(--space-3); color: var(--accent); cursor: pointer; }
+.project-details h4 { margin-block: var(--space-4) var(--space-2); font-size: var(--text-lg); }
+.project-details p + p { margin-block-start: var(--space-2); }
+.project-details ol { padding-inline-start: 1.5em; color: var(--fg-2); font-size: var(--text-lg); }
+.project-details li + li { margin-block-start: var(--space-2); }
 .writing-card, .capability-card { display: flex; flex-direction: column; gap: var(--space-2); }
 .writing-link { margin-block-start: auto; padding-block-start: var(--space-2); color: var(--accent); font-weight: 600; }
 a:where(.project-card, .writing-card, .contact-primary, .contact-secondary) { transition: border-color var(--motion-base) var(--ease-standard); }
